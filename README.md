@@ -12,7 +12,9 @@ Designed to mimic a physical hanging wall calendar, this app features seasonal K
 
 | Monthly View | Daily Note View | Date Range View |
 |:---:|:---:|:---:|
-| <img src="/screenshots/screenshot-1.png" alt="Monthly Notes View" width="300"/> | <img src="/screenshots/screenshot-2.png" alt="Daily Notes View" width="300"/> | <img src="/screenshots/screenshot-3.png" alt="Date Range View" width="300"/> |
+| <img src="./public/screenshots/screenshot-1.png" width="300"/>
+<img src="./public/screenshots/screenshot-2.png" width="300"/>
+<img src="./public/screenshots/screenshot-3.png" width="300"/> |
 
 ---
 
