@@ -1,38 +1,62 @@
+<div align="center">
+
 # 📅 Interactive Calendar
 
-A polished and responsive calendar experience built with **Next.js**, **React**, **Tailwind CSS**, and **Framer Motion**.
+### A premium, motion-rich wall calendar experience built with Next.js, React, Tailwind CSS, and Framer Motion
 
-Designed with a premium wall-calendar feel, the app combines seasonal visuals, smooth month transitions, and a clean notes experience for daily, monthly, and date-range planning.
+<p align="center">
+  Seasonal visuals • Dynamic color sync • Smooth month transitions • Smart notes panel
+</p>
 
-<p align="left">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js" />
-  <img alt="React" src="https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react" />
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-v4-0F172A?style=flat-square&logo=tailwindcss" />
-  <img alt="Framer Motion" src="https://img.shields.io/badge/Framer_Motion-Animation-black?style=flat-square&logo=framer" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-16-0f0f0f?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-19-0ea5e9?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06b6d4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Framer_Motion-Animation-a855f7?style=for-the-badge&logo=framer&logoColor=white" />
+</p>
+
+</div>
+
+---
+
+## ✨ Overview
+
+Interactive Calendar is a polished frontend experience inspired by a physical hanging wall calendar. It combines cinematic seasonal imagery, smooth animated transitions, and a clean note-taking workflow for monthly, daily, and range-based planning.
+
+---
+
+## 🎬 Motion Preview
+
+> Add a short GIF here to highlight the month-switch animation and overall interaction quality.
+
+<p align="center">
+  <img src="./public/screenshots/demo.gif" alt="Interactive Calendar motion preview" width="900" />
 </p>
 
 ---
 
-## Preview
+## 📸 Screens
 
-| Monthly View | Notes View | Range Selection |
-|:---:|:---:|:---:|
-| <img src="./public/screenshots/screenshot-1.png" alt="Monthly view" width="280" /> | <img src="./public/screenshots/screenshot-2.png" alt="Notes view" width="280" /> | <img src="./public/screenshots/screenshot-3.png" alt="Range selection view" width="280" /> |
-
----
-
-## Features
-
-- 🌤️ Seasonal banner that changes with the current month
-- 🎨 Dynamic theme syncing based on extracted image colors
-- 🎞️ Smooth animated month transitions with Framer Motion
-- 📝 Notes support for a full month, single day, or custom date range
-- 📍 Clear indicators for weekends, holidays, and the current day
-- 📱 Responsive layout for desktop and mobile screens
+<p align="center">
+  <img src="./public/screenshots/screenshot-1.png" alt="Monthly calendar view" width="30%" />
+  <img src="./public/screenshots/screenshot-2.png" alt="Daily notes panel" width="30%" />
+  <img src="./public/screenshots/screenshot-3.png" alt="Date range selection view" width="30%" />
+</p>
 
 ---
 
-## Tech Stack
+## 🚀 Highlights
+
+- 🌤️ **Season-aware hero section** that changes with the current month
+- 🎨 **Dynamic theme adaptation** using extracted colors from seasonal imagery
+- 🎞️ **Framer Motion transitions** for smooth and engaging calendar navigation
+- 📝 **Flexible notes system** for month-level, day-level, and range-based planning
+- 📍 **Thoughtful visual indicators** for weekends, holidays, and the current date
+- 📱 **Responsive layout** optimized for both desktop and mobile devices
+
+---
+
+## 🛠️ Tech Stack
 
 - **Framework:** Next.js 16
 - **Library:** React 19
@@ -43,11 +67,11 @@ Designed with a premium wall-calendar feel, the app combines seasonal visuals, s
 
 ---
 
-## Getting Started
+## ⚙️ Getting Started
 
 ### Prerequisites
 
-- Node.js 20 or later
+- Node.js 20+
 
 ### Installation
 
@@ -62,7 +86,7 @@ Open `http://localhost:3000` in your browser.
 
 ---
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 src/
@@ -79,6 +103,6 @@ src/
 
 ---
 
-## License
+## 📝 License
 
 This project is open source and free to use.
