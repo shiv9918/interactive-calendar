@@ -25,13 +25,6 @@ Interactive Calendar is a polished frontend experience inspired by a physical ha
 
 ---
 
-## 🎬 Motion Preview
-
-> Add a short GIF here to highlight the month-switch animation and overall interaction quality.
-
-<p align="center">
-  <img src="./public/screenshots/demo.gif" alt="Interactive Calendar motion preview" width="900" />
-</p>
 
 ---
 
